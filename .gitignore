@@ -3,6 +3,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 venv_ML/
+.vscode/
 
 # C extensions
 *.so
